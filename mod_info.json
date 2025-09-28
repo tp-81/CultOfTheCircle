@@ -1,0 +1,15 @@
+{
+  "id": "cotc",
+  "name": "Cult Of The Circle",
+  "author": "TP 'Mirkka'",
+  "utility": "false",
+  "version": "1.0",
+  "description": "Bar encounters - pay tribute to reveal unknown gate locations",
+  "gameVersion": "0.98a-RC8",
+  "jars": [
+    "jars/CultOfTheCircle.jar"
+  ],
+  "modPlugin": "cotc.CultOfTheCirclePlugin",
+  "dependencies": [
+  ]
+}
